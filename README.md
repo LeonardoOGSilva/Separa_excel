@@ -43,7 +43,7 @@ pasta = "Filtrados"
 Execute o script. Para cada nome da lista, será gerado um arquivo Excel com os registros correspondentes.
 
 ▶️ Como executar
-python seu_script.py
+python separa_excel_.py
 
 
 O script exibirá mensagens informando se encontrou registros para cada nome e os arquivos criados.
