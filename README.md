@@ -1,4 +1,4 @@
-#📊 Filtrador de Excel por Nome de ADM
+📊 Filtrador de Excel por Nome de ADM
 
 Este script em Python permite filtrar dados de um arquivo Excel por uma lista de nomes (como instituições ou clientes) e gerar arquivos individuais para cada nome encontrado.
 
